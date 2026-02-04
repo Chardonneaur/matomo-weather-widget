@@ -1,0 +1,15 @@
+{
+    "name": "WeatherWidget",
+    "description": "Affiche la météo du jour en France sur le tableau de bord",
+    "version": "1.0.0",
+    "theme": false,
+    "require": {
+        "piwik": ">=4.0.0,<6.0.0"
+    },
+    "authors": [
+        {
+            "name": "Matomo Plugin Developer"
+        }
+    ],
+    "license": "GPL v3+"
+}

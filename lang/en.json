@@ -1,0 +1,11 @@
+{
+    "WeatherWidget": {
+        "Weather": "Weather",
+        "TodayWeather": "Today's Weather in France",
+        "Humidity": "Humidity",
+        "Wind": "Wind",
+        "DataSource": "Source",
+        "ErrorTitle": "Unable to load weather",
+        "ErrorFetchingData": "Unable to fetch weather data from API"
+    }
+}
