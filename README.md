@@ -1,8 +1,16 @@
 # Weather Widget
 
+Displays current weather on your dashboard with configurable location and units. Powered by Open-Meteo.
+
+> **Warning**
+>
+> This plugin is experimental and was coded using [Claude Code](https://claude.ai).
+> It is provided without any warranty regarding quality, stability, or performance.
+> This is a community project and is not officially supported by Matomo.
+
 ## Description
 
-Display real-time weather information directly on your Matomo dashboard. The widget shows current temperature, weather conditions, humidity, and wind speed for any location in the world.
+Display real-time weather information directly on your dashboard. The widget shows current temperature, weather conditions, humidity, and wind speed for any location in the world.
 
 Powered by the free [Open-Meteo API](https://open-meteo.com/) — no API key required.
 
@@ -19,37 +27,27 @@ Powered by the free [Open-Meteo API](https://open-meteo.com/) — no API key req
 
 Once activated, add the "Today's Weather" widget to any dashboard. Configure the location and units in **Administration > General Settings > WeatherWidget**.
 
-## FAQ
+## Requirements
 
-**How do I change the city?**
+- Matomo >= 5.0
+- PHP >= 8.1
 
-Go to Administration > General Settings, find the WeatherWidget section, and update the latitude, longitude, city name, and timezone fields.
+## Installation
 
-**Does this plugin make external requests?**
+### From Matomo Marketplace
+1. Go to Administration > Marketplace
+2. Search for "WeatherWidget"
+3. Click Install
 
-Yes, it calls the Open-Meteo API (api.open-meteo.com) to fetch weather data. Requests are cached for 30 minutes to minimize external calls.
-
-**Do I need an API key?**
-
-No. Open-Meteo provides free weather data without authentication.
+### Manual Installation
+1. Download the latest release from GitHub
+2. Extract to your `matomo/plugins/` directory
+3. Activate the plugin in Administration > Plugins
 
 ## Changelog
 
-### 1.0.0
-
-- Initial release
-- Current weather display with temperature, humidity, wind speed
-- Configurable location via admin settings (latitude, longitude, city name, timezone)
-- Metric and imperial unit support
-- 30-minute response caching with stale-cache fallback
-- English and French translations
-- Dark mode support via CSS custom properties
-- Input validation on all settings (numeric ranges, timezone whitelist, length limits)
-
-## Support
-
-Please report issues on the plugin's repository.
+See [CHANGELOG.md](CHANGELOG.md) or the changelog tab on this page.
 
 ## License
 
-GPL v3+
+GPL-3.0+. See [LICENSE](LICENSE) for details.

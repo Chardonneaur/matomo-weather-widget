@@ -1,15 +1,30 @@
 {
     "name": "WeatherWidget",
-    "description": "Displays current weather on your Matomo dashboard with configurable location and units",
-    "version": "1.0.0",
+    "description": "Displays current weather on your dashboard with configurable location and units. Powered by Open-Meteo.",
+    "version": "1.1.0",
     "theme": false,
     "require": {
-        "matomo": ">=5.0.0-b1,<6.0.0-b1"
+        "matomo": ">=5.0.0-b1,<6.0.0-b1",
+        "php": ">=8.1.0"
     },
     "authors": [
         {
-            "name": "Matomo Plugin Developer"
+            "name": "Chardonneaur",
+            "homepage": "https://github.com/Chardonneaur"
         }
     ],
-    "license": "GPL v3+"
+    "license": "GPL-3.0+",
+    "homepage": "https://github.com/Chardonneaur/WeatherWidget",
+    "keywords": [
+        "weather",
+        "widget",
+        "dashboard",
+        "open-meteo",
+        "temperature",
+        "forecast"
+    ],
+    "support": {
+        "issues": "https://github.com/Chardonneaur/WeatherWidget/issues",
+        "source": "https://github.com/Chardonneaur/WeatherWidget"
+    }
 }
